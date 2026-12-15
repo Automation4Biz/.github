@@ -2,7 +2,7 @@
 
 ## Overview
 
-Organization profile repository: `README.md` is shown on the Automation4Biz GitHub page. It holds no code.
+Organization profile repository: `profile/README.md` is shown on the Automation4Biz GitHub page (the root `README.md` is only this repo's front page). It holds no product code; it contains the profile and the versioning/CI tooling.
 
 ## Commands
 
